@@ -7,7 +7,7 @@ Dieses Projekt dient als technischer "Proof of Concept" für eine klassische 3-S
 Demonstration von Best Practices im Bereich:
 * **Dependency Injection** (Spring IoC Container)
 * **REST-Konventionen** (Ressourcen-orientierte Architektur)
-* **ORM / Persistenz** (JPA & Hibernate)
+* **ORM** (JPA & Hibernate)
 * **Build Management** (Maven)
 
 ## 🛠 Tech Stack
