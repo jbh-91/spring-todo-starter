@@ -12,7 +12,7 @@ Demonstration von Best Practices im Bereich:
 
 ## 🛠 Tech Stack
 * **Java:** 25 LTS
-* **Framework:** Spring Boot 4.0.x
+* **Framework:** Spring Boot 4.0.1
 * **Datenbank:** H2 Database (In-Memory für maximale Portabilität)
 * **Build Tool:** Maven
 * **Test:** JUnit 5 (Grundgerüst)
